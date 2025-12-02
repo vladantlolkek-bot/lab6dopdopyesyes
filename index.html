@@ -1,0 +1,130 @@
+<section class="skills-section">
+    <div class="skills-container">
+        <h2 class="section-title">Технологии, которыми я владею</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>HTML & CSS</h3>
+                <p>Семантика, адаптивность, Flexbox, CSS Grid.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚙️</div>
+                <h3>JavaScript</h3>
+                <p>DOM, события, динамическое обновление интерфейса.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🐍</div>
+                <h3>Python</h3>
+                <p>Парсеры, скрипты, автоматизация, обработка данных.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🧰</div>
+                <h3>Git & GitHub</h3>
+                <p>Коммиты, ветки, pull requests, командная работа.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>Адаптивность</h3>
+                <p>Корректная работа сайта на всех устройствах.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>UI / UX</h3>
+                <p>Создание удобных и стильных интерфейсов.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+
+
+
+.skills-section {
+    width: 100%;
+    padding: 70px 0;
+    background: #222831;
+    color: #EEEEEE;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.skills-container {
+    width: 80%;
+    max-width: 1440px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #00ADB5;
+    margin-bottom: 50px;
+}
+
+
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* ПК – 3 карточки */
+    gap: 30px;
+}
+
+
+
+.skill-card {
+    background: #393E46;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,.25);
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0,0,0,.35);
+}
+
+.skill-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    color: #00ADB5;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    font-size: 16px;
+}
+
+
+
+
+@media (max-width: 1200px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+</style>
